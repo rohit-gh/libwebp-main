@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr libwebpdemux.a CMakeFiles/webpdemux.dir/src/demux/anim_decode.c.o CMakeFiles/webpdemux.dir/src/demux/demux.c.o
+"/usr/bin/gcc-ranlib-13" libwebpdemux.a

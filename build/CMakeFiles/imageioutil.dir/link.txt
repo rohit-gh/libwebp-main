@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr libimageioutil.a CMakeFiles/imageioutil.dir/imageio/imageio_util.c.o
+"/usr/bin/gcc-ranlib-13" libimageioutil.a

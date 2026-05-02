@@ -1,0 +1,1 @@
+/usr/bin/cc  -pthread -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/get_disto.dir/extras/get_disto.c.o -o get_disto  libimagedec.a libimageioutil.a libwebpdemux.a libwebp.a libsharpyuv.a -lm /usr/lib/x86_64-linux-gnu/libjpeg.a 

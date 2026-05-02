@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr libexampleutil.a CMakeFiles/exampleutil.dir/examples/example_util.c.o
+"/usr/bin/gcc-ranlib-13" libexampleutil.a

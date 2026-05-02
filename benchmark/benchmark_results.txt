@@ -1,0 +1,77 @@
+============================================================
+  WebP Benchmark - Wednesday 29 April 2026 05:59:48 PM IST
+  cwebp: /home/rohit/Documents/open-source/libwebp-main/build/cwebp
+  Iterations per test: 5
+============================================================
+
+CPU: 13th Gen Intel(R) Core(TM) i7-13700
+Cores: 24
+
+Found 6 test images.
+
+IMAGE                     DIMENSIONS   MODE       Q     M      ENC(ms)    DEC(ms)     OUT(B)    RATIO
+-----------------------------------------------------------------------------------------------------------
+graphic                   1024 772     lossy      75    4           59         19     196528   12.06x
+graphic                   1024 772     lossy      75    0           25         14     218760   10.84x
+graphic                   1024 772     lossy      75    6          162         17     193462   12.25x
+graphic                   1024 772     lossy      50    0           28         16     177136   13.38x
+graphic                   1024 772     lossy      90    4           77         20     324354    7.31x
+graphic                   1024 772     lossless   75    0           32         22    1488294    1.59x
+graphic                   1024 772     lossless   75    4          202         25    1414788    1.67x
+graphic                   1024 772     lossless   75    6          594         21    1405462    1.68x
+
+photo_large               550 368      lossy      75    4           25         11      33700   18.01x
+photo_large               550 368      lossy      75    0           21         15      41312   14.69x
+photo_large               550 368      lossy      75    6           46          6      31274   19.41x
+photo_large               550 368      lossy      50    0           19         13      30072   20.19x
+photo_large               550 368      lossy      90    4           30         11      65710    9.24x
+photo_large               550 368      lossless   75    0           15         18     348972    1.74x
+photo_large               550 368      lossless   75    4           79         10     305988    1.98x
+photo_large               550 368      lossless   75    6          284          8     304868    1.99x
+
+photo_medium              550 404      lossy      75    4           29          8      76668    8.69x
+photo_medium              550 404      lossy      75    0           10          7      81420    8.18x
+photo_medium              550 404      lossy      75    6           66         10      74198    8.98x
+photo_medium              550 404      lossy      50    0           17         16      63224   10.54x
+photo_medium              550 404      lossy      90    4           29         13     124304    5.36x
+photo_medium              550 404      lossless   75    0           18         10     443306    1.50x
+photo_medium              550 404      lossless   75    4           96          9     414430    1.60x
+photo_medium              550 404      lossless   75    6          400         10     413542    1.61x
+
+photo_small               1280 720     lossy      75    4           82         20     261428   10.57x
+photo_small               1280 720     lossy      75    0           32         24     282990    9.77x
+photo_small               1280 720     lossy      75    6          245         20     250482   11.03x
+photo_small               1280 720     lossy      50    0           22         18     217376   12.71x
+photo_small               1280 720     lossy      90    4           95         26     451046    6.12x
+photo_small               1280 720     lossless   75    0           52         18    1324548    2.08x
+photo_small               1280 720     lossless   75    4          230         18    1196236    2.31x
+photo_small               1280 720     lossless   75    6          624         24    1193324    2.31x
+
+portrait                  1024 752     lossy      75    4           46         13      75422   30.62x
+portrait                  1024 752     lossy      75    0           19         18      95562   24.17x
+portrait                  1024 752     lossy      75    6           81         16      71786   32.18x
+portrait                  1024 752     lossy      50    0           23         16      69236   33.36x
+portrait                  1024 752     lossy      90    4           60         18     153562   15.04x
+portrait                  1024 752     lossless   75    0           43         20    1066794    2.16x
+portrait                  1024 752     lossless   75    4          227         22     938204    2.46x
+portrait                  1024 752     lossless   75    6          476         19     911516    2.53x
+
+synthetic_large           2048 1536    lossy      75    4           54         20      13304  709.35x
+synthetic_large           2048 1536    lossy      75    0           32         16      21642  436.05x
+synthetic_large           2048 1536    lossy      75    6           61         17      13304  709.35x
+synthetic_large           2048 1536    lossy      50    0           38         25      19934  473.42x
+synthetic_large           2048 1536    lossy      90    4           60         16      32138  293.64x
+synthetic_large           2048 1536    lossless   75    0           43         18      14414  654.72x
+synthetic_large           2048 1536    lossless   75    4          494         24      13446  701.85x
+synthetic_large           2048 1536    lossless   75    6          514         19      10550  894.52x
+
+============================================================
+Results saved to: /home/rohit/Documents/open-source/libwebp-main/benchmark/results.csv
+============================================================
+
+=== SUMMARY ===
+Total lossy encode configs tested: 30
+Total lossless encode configs tested: 18
+Average lossy encode time (q75 m4): 49ms
+Average lossy encode time (q75 m0): 23ms
+Average lossless encode time (m4): 221ms

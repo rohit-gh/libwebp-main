@@ -1,0 +1,2 @@
+"/usr/bin/gcc-ar-13" cr libimageenc.a CMakeFiles/imageenc.dir/imageio/image_enc.c.o
+"/usr/bin/gcc-ranlib-13" libimageenc.a

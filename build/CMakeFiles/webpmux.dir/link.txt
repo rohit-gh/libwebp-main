@@ -1,0 +1,1 @@
+/usr/bin/cc  -pthread -O3 -DNDEBUG -flto=auto -fno-fat-lto-objects CMakeFiles/webpmux.dir/examples/webpmux.c.o -o webpmux  libexampleutil.a libimageioutil.a libwebpmux.a libwebp.a libsharpyuv.a -lm 

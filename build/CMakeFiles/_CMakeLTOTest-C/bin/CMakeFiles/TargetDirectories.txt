@@ -1,0 +1,4 @@
+/home/rohit/Documents/open-source/libwebp-main/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/foo.dir
+/home/rohit/Documents/open-source/libwebp-main/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/boo.dir
+/home/rohit/Documents/open-source/libwebp-main/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/edit_cache.dir
+/home/rohit/Documents/open-source/libwebp-main/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/rebuild_cache.dir
